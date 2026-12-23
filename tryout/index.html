@@ -92,7 +92,13 @@ p{margin:0 0 10px}
 .scorecard .sub{display:block;font-size:12.5px;color:var(--muted)}
 .hidden{display:none !important}
 .small{font-size:13px;color:var(--muted)}
-@media(max-width:640px){.sub-name{display:none}.wrap{padding-bottom:110px}
+@media(max-width:640px){
+ .sub-name{display:none}
+ .wrap{padding-bottom:110px}
+ .footer-in{padding:8px 8px;gap:5px}
+ .footer-in .grow{display:none}
+ .footer-in .btn{flex:1 1 0;padding:10px 4px;font-size:13px;white-space:nowrap;text-align:center}
+ .footer-in .btn.ghost{padding:10px 4px}
  .summary{font-size:14px}
  .summary tr:first-child{display:none}
  .summary tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}
@@ -100,7 +106,8 @@ p{margin:0 0 10px}
  .summary .nm{display:block;font-weight:600;margin-bottom:3px}
  .summary td.num{text-align:left;font-size:13.5px;margin-right:12px;white-space:nowrap}
  .summary td.num::before{content:attr(data-l) " "}
- .summary tr.tot .nm{color:var(--green)}}
+ .summary tr.tot .nm{color:var(--green)}
+}
 </style>
 </head>
 <body>
